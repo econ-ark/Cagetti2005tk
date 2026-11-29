@@ -2,7 +2,7 @@
   "@context": "https://raw.githubusercontent.com/codemeta/codemeta/master/codemeta.jsonld",
   "@type": "SoftwareSourceCode",
   "name": "Cagetti2005tk",
-  "description": "REMARK-in-progress (standard tier): partial-equilibrium reproduction of the household Bellman system in Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5)).",
+  "description": "Tier 2 REMARK (listed in the Econ-ARK REMARK catalog): partial-equilibrium reproduction of the household Bellman system in Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5)).",
   "version": "0.2.0",
   "keywords": [
     "entrepreneurship",
