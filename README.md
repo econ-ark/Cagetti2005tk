@@ -1,10 +1,12 @@
 # Cagetti2005tk
 
 Partial computational reproduction of **Cagetti and De Nardi (2006)**,
-*Entrepreneurship, Frictions, and Wealth*, packaged as an Econ-ARK
-**REMARK** (Tier 2: reproducible). It began as a course project and has
-been listed in the [Econ-ARK REMARK catalog](https://econ-ark.org/materials/?select=REMARK)
-since November 24, 2026 ([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)).
+*Entrepreneurship, Frictions, and Wealth*. It began as an Advanced
+Macroeconomics II course project. Econ-ARK first listed it as a Tier 2
+**REMARK** on November 24, 2026
+([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)).
+Official project page:
+[econ-ark.org/materials/cagetti2005tk](https://econ-ark.org/materials/cagetti2005tk/).
 
 [![Powered by Econ-ARK](./@resources/econ-ark/PoweredByEconARK.svg)](https://econ-ark.org)
 

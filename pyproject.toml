@@ -1,11 +1,11 @@
-# Cagetti2005tk is a research-reproduction project (Econ-ARK REMARK-in-progress),
+# Cagetti2005tk is a research-reproduction project (Econ-ARK REMARK),
 # not an installable package. This pyproject.toml manages dependencies only
 # (no build-system needed). Layout and build tooling are inherited from the
 # HAFiscal REMARK template; see NOTICES.md.
 
 [project]
 name = "cagetti2005tk"
-version = "0.2.0"
+version = "1.0.0"
 description = "REMARK: partial-equilibrium reproduction of Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth'."
 requires-python = ">=3.9,<3.10"
 authors = [
