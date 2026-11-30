@@ -1,7 +1,7 @@
 ---
-# REMARK-style metadata (Econ-ARK ecosystem). This does not assert
-# official listing on econ-ark.org -- this is a REMARK-in-progress at
-# the baseline (standard) tier. Editorial / catalog acceptance is pending.
+# REMARK metadata (Econ-ARK ecosystem). Listed in the Econ-ARK REMARK
+# catalog since 2026-11-24 (econ-ark/REMARK#183). Tier 2 (Reproducible
+# REMARK); no Zenodo DOI yet, so not Tier 3 (Published REMARK).
 tier: 2
 github_repo_url: https://github.com/rzheng2112/Cagetti2005tk
 remark-name: Cagetti2005tk
@@ -30,17 +30,17 @@ keywords:
 
 # Cagetti2005tk
 
-This is a **REMARK-in-progress** (documentation target: Tier 2) that
-partially reproduces the theoretical model of
+This is a Tier 2 (Reproducible) **REMARK** that partially reproduces the
+theoretical model of
 
 > Cagetti, M. and De Nardi, M. (2006),
 > *Entrepreneurship, Frictions, and Wealth*,
 > **Journal of Political Economy**, 114(5), 835--870.
 > [doi:10.1086/508032](https://doi.org/10.1086/508032)
 
-It is **not** an officially accepted Econ-ARK catalog REMARK. Local
-reproduction and documentation are under review; do not treat `tier: 2`
-in the front matter as catalog certification.
+It has been listed in the [Econ-ARK REMARK catalog](https://econ-ark.org/materials/?select=REMARK)
+since November 24, 2026 ([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)). It does not
+yet have a Zenodo DOI, which a Published (Tier 3) REMARK requires.
 
 ## What a reviewer should read first
 
@@ -115,7 +115,7 @@ VFI converges in 115 iterations with final sum-norm
 
 ## What IS NOT reproduced
 
-This REMARK-in-progress does **not** claim to match the paper's full
+This REMARK does **not** claim to match the paper's full
 general-equilibrium stationary distribution:
 
 - **Partial equilibrium.** The net interest rate (0.065) comes from Table 7 and the wage is normalized to one; Appendix B capital-market clearing is not iterated.

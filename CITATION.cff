@@ -5,7 +5,7 @@ message: >-
   If you use this repository, please cite it using the metadata below. When
   referring to the economic model, cite the preferred citation (journal article).
 type: software
-# REMARK-in-progress version; align with pyproject.toml and codemeta.json.
+# Release version; align with pyproject.toml and codemeta.json.
 version: 0.2.0
 authors:
   - given-names: Rudan
