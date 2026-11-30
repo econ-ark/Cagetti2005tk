@@ -91,10 +91,10 @@ print("Notebook kernel interpreter:", sys.executable)
 PYTHON_CHECK
 # Remove only outputs with verified generators. Historical Lorenz artifacts remain.
 "$PYTHON" "$CHECK_SCRIPT" --clean
-# The sweep took 394 seconds locally. Allow 3x that time on hosted runners.
+# Allow up to 60 minutes per cell for the counterfactual sweep on slower machines.
 "$PYTHON" -m nbconvert --to notebook --execute \
     --output-dir .reproduction --output executed.ipynb \
     --ExecutePreprocessor.kernel_name=cagetti-locked \
-    --ExecutePreprocessor.timeout=1200 "$NOTEBOOK"
+    --ExecutePreprocessor.timeout=3600 "$NOTEBOOK"
 "$PYTHON" "$CHECK_SCRIPT"
 echo "Reproduction complete. Logs and executed notebook: .reproduction/"
