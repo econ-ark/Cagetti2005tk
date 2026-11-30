@@ -1,8 +1,6 @@
 ---
-# REMARK metadata (Econ-ARK ecosystem). Listed in the Econ-ARK REMARK
-# catalog since 2026-11-24 (econ-ark/REMARK#183). Tier 2 (Reproducible
-# REMARK); no Zenodo DOI yet, so not Tier 3 (Published REMARK).
-tier: 2
+# Econ-ARK first listed Cagetti2005tk as a Tier 2 REMARK on 2026-11-24 (econ-ark/REMARK#183).
+tier: 3
 github_repo_url: https://github.com/rzheng2112/Cagetti2005tk
 remark-name: Cagetti2005tk
 notebooks:
@@ -30,17 +28,19 @@ keywords:
 
 # Cagetti2005tk
 
-This is a Tier 2 (Reproducible) **REMARK** that partially reproduces the
-theoretical model of
+Cagetti2005tk is a partial-equilibrium computational reproduction of the
+household problem in Cagetti and De Nardi (2006). Econ-ARK first listed
+the project as a Tier 2 REMARK on November 24, 2026
+([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)).
+The official project page is
+<https://econ-ark.org/materials/cagetti2005tk/>.
+
+The original paper is
 
 > Cagetti, M. and De Nardi, M. (2006),
 > *Entrepreneurship, Frictions, and Wealth*,
 > **Journal of Political Economy**, 114(5), 835--870.
 > [doi:10.1086/508032](https://doi.org/10.1086/508032)
-
-It has been listed in the [Econ-ARK REMARK catalog](https://econ-ark.org/materials/?select=REMARK)
-since November 24, 2026 ([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)). It does not
-yet have a Zenodo DOI, which a Published (Tier 3) REMARK requires.
 
 ## What a reviewer should read first
 

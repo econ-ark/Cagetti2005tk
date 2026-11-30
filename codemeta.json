@@ -2,8 +2,8 @@
   "@context": "https://raw.githubusercontent.com/codemeta/codemeta/master/codemeta.jsonld",
   "@type": "SoftwareSourceCode",
   "name": "Cagetti2005tk",
-  "description": "Tier 2 REMARK (listed in the Econ-ARK REMARK catalog): partial-equilibrium reproduction of the household Bellman system in Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5)).",
-  "version": "0.2.0",
+  "description": "Partial-equilibrium reproduction of the household Bellman system in Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5)). Solves the fixed-price household problem and computes a stationary distribution for young households.",
+  "version": "1.0.0",
   "keywords": [
     "entrepreneurship",
     "wealth distribution",

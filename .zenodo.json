@@ -1,7 +1,8 @@
 {
   "title": "Cagetti2005tk: a partial-equilibrium reproduction of the household Bellman system in Cagetti & De Nardi (2006)",
-  "description": "Tier 2 REMARK, listed in the Econ-ARK REMARK catalog, that solves the household-side Bellman system of Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5), 835-870), in partial equilibrium at the paper's Table 5 calibration, using the SolvingMicroDSOPs Endogenous Grid Method stage. See REMARK.md for the detailed scope (occupational choice, value functions, calibrated parameters, persisted artifacts) and for what is *not* reproduced (the full general-equilibrium fixed point, the four-status demographic kernel, the estate-tax counterfactual).",
+  "description": "Computational reproduction software that solves the fixed-price household problem in Cagetti & De Nardi (2006), 'Entrepreneurship, Frictions, and Wealth' (Journal of Political Economy 114(5), 835-870), at the paper's Table 5 calibration using the SolvingMicroDSOPs Endogenous Grid Method stage, and computes a stationary distribution for young households. See REMARK.md for scope (occupational choice, value functions, calibrated parameters, persisted artifacts) and for what is not reproduced (full general-equilibrium fixed point, four-status demographic kernel, estate-tax counterfactual).",
   "license": "Apache-2.0",
+  "upload_type": "software",
   "creators": [
     {
       "name": "Zheng, Rudan",
@@ -25,7 +26,7 @@
       "scheme": "doi"
     },
     {
-      "identifier": "https://github.com/rzheng2112/Cagetti2005tk",
+      "identifier": "https://github.com/rzheng2112/Cagetti2005tk/releases/tag/v1.0.0",
       "relation": "isIdenticalTo",
       "scheme": "url"
     },
@@ -35,20 +36,9 @@
       "scheme": "url"
     }
   ],
-  "communities": [
-    {
-      "identifier": "econ-ark"
-    }
-  ],
   "subjects": [
     {"term": "D31", "scheme": "jel"},
     {"term": "E21", "scheme": "jel"},
     {"term": "L26", "scheme": "jel"}
-  ],
-  "language": "eng",
-  "resource_type": {
-    "type": "software",
-    "title": "Computational Model"
-  },
-  "upload_type": "software"
+  ]
 }

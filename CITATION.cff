@@ -2,11 +2,13 @@
 cff-version: 1.2.0
 title: Cagetti2005tk
 message: >-
-  If you use this repository, please cite it using the metadata below. When
-  referring to the economic model, cite the preferred citation (journal article).
+  Cite this software when using the Cagetti2005tk reproduction package.
+  Cite Cagetti and De Nardi (2006) for the original economic model
+  (see references).
 type: software
-# Release version; align with pyproject.toml and codemeta.json.
-version: 0.2.0
+# Align with pyproject.toml and codemeta.json. Zenodo assigns the
+# version-specific software DOI after the v1.0.0 release is published.
+version: 1.0.0
 authors:
   - given-names: Rudan
     family-names: Zheng
@@ -23,18 +25,18 @@ keywords:
   - course project
   - reproducibility
   - REMARK
-preferred-citation:
-  type: article
-  authors:
-    - family-names: Cagetti
-      given-names: Marco
-    - family-names: De Nardi
-      given-names: Mariacristina
-  title: 'Entrepreneurship, Frictions, and Wealth'
-  year: 2006
-  journal: Journal of Political Economy
-  volume: 114
-  issue: 5
-  start: 835
-  end: 870
-  doi: 10.1086/508032
+references:
+  - type: article
+    authors:
+      - family-names: Cagetti
+        given-names: Marco
+      - family-names: De Nardi
+        given-names: Mariacristina
+    title: 'Entrepreneurship, Frictions, and Wealth'
+    year: 2006
+    journal: Journal of Political Economy
+    volume: 114
+    issue: 5
+    start: 835
+    end: 870
+    doi: 10.1086/508032
