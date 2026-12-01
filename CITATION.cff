@@ -6,8 +6,8 @@ message: >-
   Cite Cagetti and De Nardi (2006) for the original economic model
   (see references).
 type: software
-# Align with pyproject.toml and codemeta.json. Zenodo assigns the
-# version-specific software DOI after the v1.0.0 release is published.
+# Align with pyproject.toml and codemeta.json. The doi below is the
+# version-specific Zenodo DOI of the v1.0.0 release.
 version: 1.0.0
 authors:
   - given-names: Rudan
