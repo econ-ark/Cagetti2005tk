@@ -5,10 +5,14 @@ Partial computational reproduction of **Cagetti and De Nardi (2006)**,
 Macroeconomics II course project. Econ-ARK first listed it as a Tier 2
 **REMARK** on November 24, 2026
 ([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)).
+Its release v1.0.0 is archived on Zenodo as
+[doi:10.5281/zenodo.24700728](https://doi.org/10.5281/zenodo.24700728), which makes it a
+Tier 3 (Published) REMARK.
 Official project page:
 [econ-ark.org/materials/cagetti2005tk](https://econ-ark.org/materials/cagetti2005tk/).
 
 [![Powered by Econ-ARK](./@resources/econ-ark/PoweredByEconARK.svg)](https://econ-ark.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24700728.svg)](https://doi.org/10.5281/zenodo.24700728)
 
 ---
 

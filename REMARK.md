@@ -1,5 +1,6 @@
 ---
 # Econ-ARK first listed Cagetti2005tk as a Tier 2 REMARK on 2026-11-24 (econ-ark/REMARK#183).
+# Tier 3 (Published REMARK): release v1.0.0 is archived on Zenodo, doi:10.5281/zenodo.24700728.
 tier: 3
 github_repo_url: https://github.com/rzheng2112/Cagetti2005tk
 remark-name: Cagetti2005tk
@@ -32,6 +33,9 @@ Cagetti2005tk is a partial-equilibrium computational reproduction of the
 household problem in Cagetti and De Nardi (2006). Econ-ARK first listed
 the project as a Tier 2 REMARK on November 24, 2026
 ([econ-ark/REMARK#183](https://github.com/econ-ark/REMARK/pull/183)).
+Its release v1.0.0 is archived on Zenodo as
+[doi:10.5281/zenodo.24700728](https://doi.org/10.5281/zenodo.24700728), which makes it a
+Tier 3 (Published) REMARK.
 The official project page is
 <https://econ-ark.org/materials/cagetti2005tk/>.
 
